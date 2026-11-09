@@ -1,0 +1,9 @@
+.git
+.env
+ai_models/datasets
+ai_models/artifacts
+ai_models/notebooks
+rag
+frontend
+monitoring
+**/__pycache__

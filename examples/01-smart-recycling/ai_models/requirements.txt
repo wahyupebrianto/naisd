@@ -1,0 +1,5 @@
+# torch & torchvision sudah ada di lokal (CUDA)
+scikit-learn
+matplotlib
+pillow
+kagglehub

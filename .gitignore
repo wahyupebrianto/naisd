@@ -1,0 +1,16 @@
+# Environments
+.env
+.venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+
+# AI Models & Vector DB (Too large for Git)
+examples/01-smart-recycling/ai_models/artifacts/
+examples/01-smart-recycling/rag/vector_db/
+examples/01-smart-recycling/ai_models/datasets/
+
+# Docker & OS
+.DS_Store

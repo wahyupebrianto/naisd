@@ -1,0 +1,14 @@
+# torch & torchvision: sudah ada di lokal; di Docker dipasang (CPU) lewat Dockerfile
+flask
+flask-jwt-extended
+flask-cors
+pymysql
+cryptography
+python-dotenv
+prometheus-flask-exporter
+pillow
+requests
+gunicorn
+pytest
+chromadb
+sentence-transformers

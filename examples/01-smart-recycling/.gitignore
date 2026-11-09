@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+ai_models/datasets/raw/*
+ai_models/datasets/splits.json
+ai_models/artifacts/*/model.pth
+rag/documents/raw/*
+rag/vector_db/*
+!**/.gitkeep
+.ipynb_checkpoints/
+frontend/flutter_app/build/
